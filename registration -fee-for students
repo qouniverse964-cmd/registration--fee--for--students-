@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main()
+{
+      int i,n;
+      int lateregistration=0;
+      int fee,totalfee=0;
+      printf("enter number of students:");
+      scanf("%d",&n);
+      
+      for(i=1; i<=n; i++)
+     {
+         printf("enter registration fee for student %d\n",i);
+         scanf("%d",&fee);
+         totalfee=totalfee+fee;
+         
+         if(fee>2500)
+         {
+             lateregistration++;
+         }
+         
+     }
+     printf("total registration fee =%d\n ",totalfee);
+     printf("late registration(fee>2500)=%d\n ",lateregistration);
+      
+
+    return 0;
+}
